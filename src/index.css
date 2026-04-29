@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-gold-50: #fdfcf1;
+  --color-gold-100: #f9f5da;
+  --color-gold-200: #f2e9b0;
+  --color-gold-300: #e7d579;
+  --color-gold-400: #d6b840;
+  --color-gold-500: #d4af37; /* Primary Gold */
+  --color-gold-600: #a37c22;
+  --color-gold-700: #7b5a1b;
+  --color-black: #0A0A0A;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black antialiased selection:bg-gold-500 selection:text-white;
+  }
+}
+
+.glass-dark {
+  @apply bg-black/80 backdrop-blur-xl border border-white/10;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #f2e9b0 50%, #a37c22 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #f2e9b0 50%, #a37c22 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.premium-card {
+  @apply bg-white border border-black/5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgb(0,0,0,0.08)] transition-all duration-500 rounded-[2rem];
+}
+
+.aurora-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  background: black;
+  z-index: 0;
+}
+
+.aurora-blob {
+  position: absolute;
+  filter: blur(80px);
+  opacity: 0.5;
+  animation: float 10s infinite alternate ease-in-out;
+  border-radius: 50%;
+}
+
+.aurora-blob-1 {
+  width: 400px;
+  height: 400px;
+  background: var(--color-gold-500);
+  top: -10%;
+  left: -10%;
+  animation-delay: 0s;
+}
+
+.aurora-blob-2 {
+  width: 500px;
+  height: 500px;
+  background: var(--color-gold-700);
+  bottom: -20%;
+  right: -10%;
+  animation-delay: -5s;
+}
+
+@keyframes float {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(50px, 50px) scale(1.1); }
+  100% { transform: translate(-50px, 50px) scale(0.9); }
+}
+
+.glass-panel {
+  @apply bg-black/40 backdrop-blur-xl border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)];
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 hover:border-gold-500/50 transition-all duration-500 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] rounded-[2rem];
+}

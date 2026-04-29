@@ -1,0 +1,147 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "displayName": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "customer"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role"]
+    },
+    "Event": {
+      "title": "Event",
+      "description": "Hosted events by Fan Times Kitchen",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "location": { "type": "string" },
+        "ticketPrice": { "type": "number" },
+        "totalTickets": { "type": "number" },
+        "soldTickets": { "type": "number" },
+        "status": { "type": "string", "enum": ["upcoming", "past", "cancelled"] },
+        "imageUrl": { "type": "string" }
+      },
+      "required": ["title", "date", "ticketPrice", "totalTickets"]
+    },
+    "Booking": {
+      "title": "Private Booking",
+      "description": "Private kitchen or event bookings",
+      "type": "object",
+      "properties": {
+        "customerName": { "type": "string" },
+        "customerEmail": { "type": "string", "format": "email" },
+        "date": { "type": "string", "format": "date-time" },
+        "guests": { "type": "number" },
+        "notes": { "type": "string" },
+        "status": { "type": "string", "enum": ["pending", "confirmed", "completed", "cancelled"] },
+        "totalPrice": { "type": "number" }
+      },
+      "required": ["customerName", "customerEmail", "date", "guests", "status"]
+    },
+    "Ticket": {
+      "title": "Ticket",
+      "description": "Event tickets purchased by users",
+      "type": "object",
+      "properties": {
+        "eventId": { "type": "string" },
+        "userId": { "type": "string" },
+        "purchaseDate": { "type": "string", "format": "date-time" },
+        "price": { "type": "number" },
+        "status": { "type": "string", "enum": ["valid", "used", "refunded"] }
+      },
+      "required": ["eventId", "userId", "purchaseDate", "price", "status"]
+    },
+    "Menu": {
+      "title": "Menu",
+      "description": "Kitchen menus",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "price": { "type": "number" }
+      },
+      "required": ["name", "category"]
+    },
+    "Recipe": {
+      "title": "Recipe",
+      "description": "Recipes details",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "ingredients": { "type": "array" },
+        "instructions": { "type": "string" },
+        "menuId": { "type": "string" }
+      },
+      "required": ["title", "instructions"]
+    },
+    "Sale": {
+      "title": "Sale",
+      "description": "Financial record of sales",
+      "type": "object",
+      "properties": {
+        "amount": { "type": "number" },
+        "type": { "type": "string", "enum": ["ticket", "booking", "other"] },
+        "referenceId": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "description": { "type": "string" }
+      },
+      "required": ["amount", "type", "date"]
+    },
+    "BlogPost": {
+      "title": "Blog Post",
+      "description": "News and fun facts",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "author": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "tags": { "type": "array" },
+        "imageUrl": { "type": "string" }
+      },
+      "required": ["title", "content", "date"]
+    }
+  },
+  "firestore": {
+    "users": {
+      "schema": "User",
+      "description": "Store users and roles"
+    },
+    "events": {
+      "schema": "Event",
+      "description": "Store events"
+    },
+    "bookings": {
+      "schema": "Booking",
+      "description": "Store private bookings"
+    },
+    "tickets": {
+      "schema": "Ticket",
+      "description": "Store ticket purchases"
+    },
+    "menus": {
+      "schema": "Menu",
+      "description": "Store kitchen menus"
+    },
+    "recipes": {
+      "schema": "Recipe",
+      "description": "Store recipes"
+    },
+    "sales": {
+      "schema": "Sale",
+      "description": "Store financial sales records"
+    },
+    "blogPosts": {
+      "schema": "BlogPost",
+      "description": "Store blog content"
+    }
+  }
+}

@@ -78,7 +78,7 @@ export default function Bookings() {
       <div className="container mx-auto max-w-4xl">
         <header className="text-center mb-16">
           <span className="text-gold-500 font-black uppercase tracking-[0.4em] text-[10px] mb-4 block">Private Events</span>
-          <h1 className="font-serif text-6xl md:text-7xl font-black text-black mb-6 tracking-tighter">
+          <h1 className="font-serif text-5xl md:text-7xl font-black text-black mb-6 tracking-tighter">
             Book Your <span className="text-gold-500 italic font-light">Experience</span>
           </h1>
           <p className="text-black/50 max-w-2xl mx-auto text-xl font-light leading-relaxed">
@@ -91,7 +91,7 @@ export default function Bookings() {
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
-            className="bg-black rounded-[3rem] p-12 text-white"
+            className="bg-black rounded-[3rem] p-8 md:p-12 text-white"
           >
             <h2 className="font-serif text-3xl font-black mb-8 tracking-tighter">Request a Booking</h2>
 

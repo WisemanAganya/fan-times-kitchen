@@ -43,9 +43,9 @@ export default function Menus() {
   return (
     <div className="min-h-screen bg-white py-24 px-6">
       <div className="container mx-auto max-w-7xl">
-        <header className="mb-20 text-center">
+        <header className="mb-12 md:mb-20 text-center">
           <span className="text-gold-500 font-black uppercase tracking-[0.4em] text-[10px] mb-4 block">The Culinary Library</span>
-          <h1 className="font-serif text-7xl font-black text-black mb-6 tracking-tighter">Our Menus</h1>
+          <h1 className="font-serif text-5xl md:text-7xl font-black text-black mb-6 tracking-tighter">Our Menus</h1>
           <p className="text-black/50 max-w-2xl mx-auto text-lg font-light leading-relaxed">
             Explore our artisanal selections. Each menu is carefully crafted to highlight seasonal Kenyan flavors and global techniques.
           </p>
@@ -85,7 +85,7 @@ export default function Menus() {
           </div>
 
           {/* Recipes Display */}
-          <div className="premium-card p-12 md:p-20 relative overflow-hidden">
+          <div className="premium-card p-8 md:p-20 relative overflow-hidden">
             <div className="absolute top-0 right-0 w-64 h-64 bg-gold-500/5 rounded-bl-[200px] -mr-32 -mt-32" />
             
             <AnimatePresence mode="wait">
@@ -98,7 +98,7 @@ export default function Menus() {
                   className="space-y-16 relative z-10"
                 >
                   <div className="border-b border-black/5 pb-12">
-                    <h2 className="font-serif text-5xl font-black text-black mb-6 tracking-tighter italic">
+                    <h2 className="font-serif text-4xl md:text-5xl font-black text-black mb-6 tracking-tighter italic">
                       {menus.find(m => m.id === selectedMenu)?.name}
                     </h2>
                     <p className="text-black/40 text-xl font-light leading-tight">

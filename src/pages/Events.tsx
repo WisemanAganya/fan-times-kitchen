@@ -103,7 +103,7 @@ export default function Events() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
             <div className="max-w-2xl">
               <span className="text-gold-500 font-black uppercase tracking-[0.4em] text-[10px] mb-6 block">Exclusive Access</span>
-              <h1 className="font-serif text-8xl md:text-9xl font-black text-white leading-[0.8] tracking-tighter mb-8">
+              <h1 className="font-serif text-6xl sm:text-8xl md:text-9xl font-black text-white leading-[0.8] tracking-tighter mb-8">
                 The <span className="text-gold-500 italic font-light">Calendar</span>
               </h1>
               <p className="text-xl text-white/50 font-light leading-relaxed">
@@ -138,7 +138,7 @@ export default function Events() {
               <motion.div
                 key={event.id}
                 whileHover={{ y: -10 }}
-                className="group relative bg-[#111] rounded-[3rem] p-12 border border-white/5 overflow-hidden transition-all duration-500 hover:border-gold-500/30"
+                className="group relative bg-[#111] rounded-[3rem] p-8 md:p-12 border border-white/5 overflow-hidden transition-all duration-500 hover:border-gold-500/30"
               >
                 {/* Background Accents */}
                 <div className="absolute top-0 right-0 w-64 h-64 bg-gold-500/5 rounded-bl-[150px] group-hover:bg-gold-500/10 transition-colors" />
@@ -162,7 +162,7 @@ export default function Events() {
                     </div>
                   </div>
 
-                  <h3 className="font-serif text-5xl font-black text-white mb-6 tracking-tighter leading-none group-hover:text-gold-200 transition-colors">
+                  <h3 className="font-serif text-3xl md:text-5xl font-black text-white mb-6 tracking-tighter leading-none group-hover:text-gold-200 transition-colors">
                     {event.title}
                   </h3>
                   

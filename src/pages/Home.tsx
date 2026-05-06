@@ -34,7 +34,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-serif text-8xl md:text-[14rem] font-black text-white leading-[0.8] mb-12 tracking-tighter"
+            className="font-serif text-6xl sm:text-8xl md:text-[10rem] lg:text-[14rem] font-black text-white leading-[0.8] mb-12 tracking-tighter"
           >
             F.T <span className="text-gold-500 italic font-light block md:inline">KITCHEN</span>
           </motion.h1>
@@ -134,10 +134,10 @@ export default function Home() {
               </div>
               
               {/* Floating Element */}
-              <div className="absolute -top-12 -right-12 w-48 h-48 gold-gradient rounded-full flex items-center justify-center text-center p-6 shadow-2xl rotate-12 hidden lg:flex">
-                 <p className="text-black font-black text-xs uppercase tracking-tighter leading-tight">
+              <div className="absolute -top-6 -right-6 md:-top-12 md:-right-12 w-32 h-32 md:w-48 md:h-48 gold-gradient rounded-full flex items-center justify-center text-center p-4 md:p-6 shadow-2xl rotate-12 flex">
+                 <p className="text-black font-black text-[10px] md:text-xs uppercase tracking-tighter leading-tight">
                     Every Sat <br />
-                    <span className="text-2xl font-serif">Feb 28</span> <br />
+                    <span className="text-xl md:text-2xl font-serif">Feb 28</span> <br />
                     3PM Til Late
                  </p>
               </div>

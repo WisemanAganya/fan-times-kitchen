@@ -44,9 +44,9 @@ export default function Profile() {
   return (
     <div className="min-h-screen bg-white py-24 px-6">
       <div className="container mx-auto max-w-6xl">
-        <header className="mb-16">
+        <header className="mb-12 md:mb-16">
           <span className="text-gold-500 font-black uppercase tracking-[0.4em] text-[10px] mb-4 block">Your Account</span>
-          <h1 className="font-serif text-6xl md:text-7xl font-black text-black mb-6 tracking-tighter">
+          <h1 className="font-serif text-5xl md:text-7xl font-black text-black mb-6 tracking-tighter">
             Welcome Back, <span className="text-gold-500 italic font-light">{user?.displayName || 'Guest'}</span>
           </h1>
         </header>
@@ -54,7 +54,7 @@ export default function Profile() {
         <div className="grid lg:grid-cols-3 gap-12">
           {/* Profile Info */}
           <div className="lg:col-span-1">
-            <div className="bg-black rounded-[3rem] p-8 text-white sticky top-8">
+            <div className="bg-black rounded-[3rem] p-8 text-white lg:sticky lg:top-8">
               <div className="flex items-center gap-4 mb-8">
                 <div className="w-16 h-16 bg-gold-500 rounded-2xl flex items-center justify-center">
                   <User className="w-8 h-8 text-black" />
@@ -113,7 +113,7 @@ export default function Profile() {
                       key={ticket.id}
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
-                      className="bg-black text-white rounded-[2rem] p-8 flex items-center justify-between"
+                      className="bg-black text-white rounded-[2rem] p-6 md:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
                     >
                       <div className="flex items-center gap-6">
                         <div className="w-12 h-12 bg-gold-500 rounded-xl flex items-center justify-center">

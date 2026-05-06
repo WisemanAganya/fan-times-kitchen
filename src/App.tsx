@@ -69,23 +69,23 @@ function PageWrapper({ children }: { children: React.ReactNode }) {
 
 function Footer() {
   return (
-    <footer className="bg-black text-white/40 py-24 px-6 border-t border-white/5">
-      <div className="container mx-auto max-w-7xl grid md:grid-cols-4 gap-16">
-        <div className="col-span-2">
-          <h2 className="font-serif text-4xl font-black text-white mb-8 tracking-tighter">
+    <footer className="bg-black text-white/40 py-16 md:py-24 px-6 border-t border-white/5">
+      <div className="container mx-auto max-w-7xl grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 md:gap-16">
+        <div className="sm:col-span-2">
+          <h2 className="font-serif text-3xl md:text-4xl font-black text-white mb-6 md:mb-8 tracking-tighter">
             F.T <span className="text-gold-500 italic font-light">KITCHEN</span>
           </h2>
-          <p className="max-w-sm mb-10 text-lg font-light leading-relaxed">
+          <p className="max-w-sm mb-8 md:mb-10 text-base md:text-lg font-light leading-relaxed">
             The gold standard of grill in Nairobi. We redefine the Nyama Choma experience with passion and precision.
           </p>
           <div className="flex gap-4">
-             <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-500 hover:text-black hover:border-gold-500 cursor-pointer transition-all">IG</div>
-             <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-500 hover:text-black hover:border-gold-500 cursor-pointer transition-all">TW</div>
+             <div className="w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-500 hover:text-black hover:border-gold-500 cursor-pointer transition-all">IG</div>
+             <div className="w-10 h-10 md:w-12 md:h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-gold-500 hover:text-black hover:border-gold-500 cursor-pointer transition-all">TW</div>
           </div>
         </div>
         <div>
-          <h4 className="text-gold-500 font-black text-xs uppercase tracking-[0.2em] mb-8">Navigation</h4>
-          <ul className="space-y-4 text-sm font-bold uppercase tracking-widest">
+          <h4 className="text-gold-500 font-black text-xs uppercase tracking-[0.2em] mb-6 md:mb-8">Navigation</h4>
+          <ul className="space-y-3 md:space-y-4 text-[11px] md:text-sm font-bold uppercase tracking-widest">
             <li><Link to="/menus" className="hover:text-white transition-colors">Menus</Link></li>
             <li><Link to="/events" className="hover:text-white transition-colors">Events</Link></li>
             <li><Link to="/bookings" className="hover:text-white transition-colors">Bookings</Link></li>
@@ -94,8 +94,8 @@ function Footer() {
           </ul>
         </div>
         <div>
-          <h4 className="text-gold-500 font-black text-xs uppercase tracking-[0.2em] mb-8">Headquarters</h4>
-          <ul className="space-y-4 text-sm font-light">
+          <h4 className="text-gold-500 font-black text-xs uppercase tracking-[0.2em] mb-6 md:mb-8">Headquarters</h4>
+          <ul className="space-y-3 md:space-y-4 text-xs md:text-sm font-light">
             <li className="text-white font-bold">Just A Bar Offroad Langata</li>
             <li>Opposite Freedom Heights Mall,<br />Nairobi, Kenya</li>
             <li className="text-gold-500 font-black">0720 818 383</li>

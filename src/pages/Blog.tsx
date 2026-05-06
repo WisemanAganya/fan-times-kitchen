@@ -39,7 +39,7 @@ export default function Blog() {
       <div className="container mx-auto max-w-7xl">
         <header className="mb-24 text-center">
           <span className="text-gold-500 font-black uppercase tracking-[0.4em] text-[10px] mb-6 block underline underline-offset-8 decoration-gold-500/30">The Dispatch</span>
-          <h1 className="font-serif text-7xl md:text-8xl font-black text-black mb-8 tracking-tighter leading-[0.9]">
+          <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl font-black text-black mb-8 tracking-tighter leading-[0.9]">
             Kitchen Tales & <br /> 
             <span className="text-gold-500 italic font-light">Culinary Wisdom</span>
           </h1>
@@ -60,7 +60,7 @@ export default function Blog() {
             <motion.article 
               key={post.id}
               whileHover={{ y: -8 }}
-              className="premium-card group relative p-12 overflow-hidden flex flex-col"
+              className="premium-card group relative p-8 md:p-12 overflow-hidden flex flex-col"
             >
               <div className="flex flex-wrap gap-6 text-[10px] uppercase font-black tracking-widest text-black/30 mb-10 pb-8 border-b border-black/5">
                 <div className="flex items-center gap-2 group-hover:text-black transition-colors">
@@ -71,7 +71,7 @@ export default function Blog() {
                 </div>
               </div>
 
-              <h2 className="font-serif text-5xl font-black text-black mb-8 group-hover:text-gold-500 transition-colors leading-tight tracking-tighter italic">
+              <h2 className="font-serif text-3xl md:text-5xl font-black text-black mb-8 group-hover:text-gold-500 transition-colors leading-tight tracking-tighter italic">
                 {post.title}
               </h2>
 
@@ -91,10 +91,10 @@ export default function Blog() {
         </div>
 
         {/* Exclusive Insights Section */}
-        <div className="mt-40 bg-black rounded-[4rem] p-20 text-white relative overflow-hidden">
+        <div className="mt-24 md:mt-40 bg-black rounded-[3rem] md:rounded-[4rem] p-8 md:p-20 text-white relative overflow-hidden">
            <div className="absolute top-0 right-0 w-[30rem] h-[30rem] bg-gold-500/10 rounded-full blur-[100px] -mr-40 -mt-40" />
            
-           <h3 className="font-serif text-5xl font-black text-white mb-16 text-center relative z-10 tracking-tighter">Gold Standard <br /> <span className="text-gold-500 italic font-light">Insights</span></h3>
+           <h3 className="font-serif text-3xl md:text-5xl font-black text-white mb-12 md:mb-16 text-center relative z-10 tracking-tighter">Gold Standard <br /> <span className="text-gold-500 italic font-light">Insights</span></h3>
            
            <div className="grid md:grid-cols-3 gap-12 relative z-10">
               <div className="space-y-6 text-center border border-white/10 p-10 rounded-[3rem] hover:bg-white/5 transition-all">
